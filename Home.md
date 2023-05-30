@@ -13,7 +13,7 @@ FLASK Insatlling
 
     $ pip install -U Flask
 
-openai api Installing
+Open Ai api Installing
 
     $ pip install openai
 
